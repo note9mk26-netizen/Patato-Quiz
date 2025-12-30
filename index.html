@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <title>Are You a Potato 🥔</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap">
+        <div class="brand">
+          <div class="logo-wrap">
+            <img class="logo-img" src="assets/logo-deen.png" />
+          </div>
+          <div class="brand-text">
+            <h1>Are You a Potato</h1>
+            <p class="dedication">This page is dedicated to our supreme leader <span class="deen">Deeeeeeeeeeeeeeeeeen</span></p>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main class="wrap">
+      <section id="home" class="card view active">
+        <form id="startForm">
+          <input id="nameInput" placeholder="Your name" required />
+          <button type="submit">Start the Roast 🔥</button>
+        </form>
+      </section>
+      <section id="quiz" class="card view">
+        <div id="questionText"></div>
+        <div id="options"></div>
+        <button id="prevBtn">Prev</button>
+        <button id="nextBtn">Next</button>
+      </section>
+      <section id="results" class="card view">
+        <h2 id="resultsTitle"></h2>
+        <div id="resultLevel"></div>
+        <div id="scoreLine"></div>
+        <p id="resultDesc"></p>
+        <button id="restartBtn">Restart</button>
+      </section>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,1 @@
+alert('Potato quiz loaded. Replace with full JS if needed');
